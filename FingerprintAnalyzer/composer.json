@@ -1,0 +1,9 @@
+{
+    "name": "silent-module/fingerprint-analyzer",
+    "type": "silent-module",
+    "autoload": {
+        "psr-4": {
+            "Modules\\FingerprintAnalyzer\\": "src/"
+        }
+    }
+}

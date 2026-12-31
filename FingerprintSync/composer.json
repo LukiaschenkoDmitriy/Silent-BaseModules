@@ -1,0 +1,9 @@
+{
+    "name": "silent-module/fingerprint-sync",
+    "type": "silent-module",
+    "autoload": {
+        "psr-4": {
+            "Modules\\FingerprintSync\\": "src/"
+        }
+    }
+}

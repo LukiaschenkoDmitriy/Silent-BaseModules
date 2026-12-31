@@ -1,0 +1,9 @@
+{
+    "name": "silent-module/isolated-display",
+    "type": "silent-module",
+    "autoload": {
+        "psr-4": {
+            "Modules\\IsolatedDisplay\\": "src/"
+        }
+    }
+}

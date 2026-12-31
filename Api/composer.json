@@ -1,0 +1,15 @@
+{
+    "name": "silent-module/api",
+    "type": "silent-module",
+    "description": "HTTP API (API Platform) to manage sessions, modules and Setups and to drive a session step by step",
+    "require": {
+        "api-platform/symfony": "^5.0",
+        "symfony/framework-bundle": "^8.1",
+        "symfony/twig-bundle": "^8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Api\\": "src/"
+        }
+    }
+}

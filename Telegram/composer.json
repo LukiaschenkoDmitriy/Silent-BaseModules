@@ -1,0 +1,10 @@
+{
+    "name": "silent-module/telegram",
+    "type": "silent-module",
+    "description": "A Telegram bot: sends messages and screenshots from scenarios, asks and waits for a reply, answers commands (telegram:bot)",
+    "autoload": {
+        "psr-4": {
+            "Modules\\Telegram\\": "src/"
+        }
+    }
+}

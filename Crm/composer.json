@@ -1,0 +1,10 @@
+{
+    "name": "silent-module/crm",
+    "type": "silent-module",
+    "description": "The bridge to the CRM: what modules show there (session UI, dashboard cards, colours and icons), and triggers that start its scenarios",
+    "autoload": {
+        "psr-4": {
+            "Modules\\Crm\\": "src/"
+        }
+    }
+}

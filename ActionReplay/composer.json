@@ -1,0 +1,10 @@
+{
+    "name": "silent-module/action-replay",
+    "type": "silent-module",
+    "description": "Records what a person does in the browser (mouse, keys, wheel, pauses) and replays it in a WebDriver session",
+    "autoload": {
+        "psr-4": {
+            "Modules\\ActionReplay\\": "src/"
+        }
+    }
+}

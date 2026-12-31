@@ -1,0 +1,9 @@
+{
+    "name": "silent-module/cookie-consent",
+    "type": "silent-module",
+    "autoload": {
+        "psr-4": {
+            "Modules\\CookieConsent\\": "src/"
+        }
+    }
+}
